@@ -1,0 +1,19 @@
+body{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 50px;
+}
+
+#colorBox{
+    width: 200px;
+    height: 200px;
+    margin: 20px auto;
+    background-color: #ccc;
+    border:2px solid #333;
+}
+
+button{
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
